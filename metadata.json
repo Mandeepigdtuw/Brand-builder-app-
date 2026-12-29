@@ -1,0 +1,6 @@
+{
+  "name": "Brand Builder",
+  "description": "Design consistent, ready-to-use marketing visuals and copy across social posts, WhatsApp messages, billboards, and email campaigns using Nano-Banana image generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
